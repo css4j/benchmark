@@ -78,9 +78,9 @@
 			</exclusions>
 		</dependency>
 		<dependency>
-			<groupId>nu.validator</groupId>
+			<groupId>io.github.carlosame</groupId>
 			<artifactId>htmlparser</artifactId>
-			<version>[1.4,1.5)</version>
+			<version>1.5</version>
 			<scope>compile</scope>
 		</dependency>
 		<dependency>

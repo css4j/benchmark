@@ -50,7 +50,7 @@
 		<dependency>
 			<groupId>io.sf.carte</groupId>
 			<artifactId>echosvg-transcoder</artifactId>
-			<version>2.3</version>
+			<version>2.6</version>
 			<scope>compile</scope>
 		</dependency>
 		<dependency>

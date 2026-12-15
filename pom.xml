@@ -80,7 +80,7 @@
 		<dependency>
 			<groupId>io.github.carlosame</groupId>
 			<artifactId>htmlparser</artifactId>
-			<version>1.5</version>
+			<version>1.5.1</version>
 			<scope>compile</scope>
 		</dependency>
 		<dependency>

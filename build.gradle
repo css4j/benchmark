@@ -51,7 +51,7 @@ dependencies {
 		exclude group: 'xml-apis', module: 'xml-apis-ext'
 	}
 	implementation 'org.w3c.css:sac:1.3' // Required by Batik
-	implementation 'io.github.carlosame:htmlparser:1.5'
+	implementation 'io.github.carlosame:htmlparser:1.5.1'
 	implementation 'org.jsoup:jsoup:1.22.1'
 
 }
